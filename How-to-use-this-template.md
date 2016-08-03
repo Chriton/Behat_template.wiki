@@ -5,7 +5,7 @@ Welcome to the Behat_template wiki!
 - add your own or use the existing ones
  
 ## Gherkin feature files
-- the feature files are located /features/Voya/
+- the feature files are located in /features/Voya/
 
 ## Step definitions 
 - all the step definition methods should be added in this file /bootstrap/Voya/VoyaContext.php
