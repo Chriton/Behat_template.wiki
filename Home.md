@@ -1,0 +1,19 @@
+Welcome to the Behat_template wiki!
+
+### Core methods 
+- core methods are located in /bootstrap/core/VoyaCore.php.
+- add your own or use the existing ones
+ 
+## Gherkin feature files
+- the feature files are located /features/Voya/
+
+## Step definitions 
+- all the step definition methods should be added in this file /bootstrap/Voya/VoyaContext.php
+
+## Behat config file
+- the main config yml is located in /config/Voya.yml
+
+## How to run Behat
+- first start the selenium server
+- then run behat use this command (when inside the Behat_template folder):
+bin/behat --config config/Voya.yml 
