@@ -14,6 +14,9 @@ Welcome to the Behat_template wiki!
 - the main config yml is located in /config/Voya.yml
 
 ## How to run Behat
-- first start the selenium server
-- then run behat use this command (when inside the Behat_template folder):
-bin/behat --config config/Voya.yml 
+- first start the selenium server:
+
+  TODO - add command
+- then run Behat with this command (when inside the Behat_template folder):
+
+ bin/behat --config config/Voya.yml
